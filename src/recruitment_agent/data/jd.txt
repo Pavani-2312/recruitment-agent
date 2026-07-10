@@ -1,0 +1,44 @@
+JOB TITLE: Junior AI Engineer
+COMPANY: TechVest Capital
+LOCATION: Bangalore, India (Hybrid)
+TYPE: Full-time
+
+ABOUT THE ROLE
+TechVest Capital is building the next generation of AI-powered financial intelligence tools.
+We are looking for a Junior AI Engineer to join our applied AI team. You will help design,
+build, and ship ML models and LLM-powered features that directly impact our products.
+This is a hands-on engineering role, not a research role.
+
+RESPONSIBILITIES
+- Implement and fine-tune ML models (classification, regression, NLP) for production use.
+- Build and maintain data pipelines feeding model training and inference.
+- Integrate LLMs via API (OpenAI, Anthropic) into product features.
+- Write clean, tested Python code reviewed by senior engineers.
+- Collaborate with product and data teams to translate requirements into working systems.
+- Document models, experiments, and results clearly.
+
+REQUIRED SKILLS AND EXPERIENCE
+- Python proficiency: numpy, pandas, scikit-learn; at least one deep learning framework
+  (PyTorch or TensorFlow).
+- Demonstrated ML project experience: end-to-end — from data prep to evaluation.
+- At least one deployed or production-adjacent ML system (cloud deployment a strong plus).
+- Familiarity with LLMs: prompt engineering, API usage, or fine-tuning experience.
+- Version control with Git; comfort working in a team codebase.
+- Clear written and verbal communication — you must be able to explain model decisions
+  to non-technical stakeholders.
+
+NICE TO HAVE
+- Experience with LangChain, LlamaIndex, or similar LLM orchestration frameworks.
+- Exposure to MLflow, Weights & Biases, or other experiment tracking tools.
+- Contributions to open-source ML projects.
+- Familiarity with financial data or time-series analysis.
+
+EDUCATION
+Bachelor's degree in Computer Science, Engineering, Mathematics, or a related field,
+or equivalent practical experience. GPA and institution prestige are not evaluation criteria.
+
+WHAT WE OFFER
+- Competitive salary (₹8–14 LPA depending on experience).
+- Direct mentorship from senior ML engineers.
+- Access to GPU compute and frontier model APIs.
+- Fast career progression in a small, high-output team.

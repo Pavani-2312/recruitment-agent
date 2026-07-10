@@ -1,0 +1,40 @@
+RAHUL VERMA
+rahul.verma@email.com | github.com/rahulv | Pune, India
+
+SUMMARY
+Software developer with 1.5 years of experience in backend Python development.
+Self-taught in machine learning through online courses. Looking to transition into
+an applied AI/ML role.
+
+SKILLS
+Python, Pandas, NumPy, scikit-learn, Flask, PostgreSQL, Git, Docker (basic),
+Jupyter Notebook
+
+EXPERIENCE
+Backend Developer — Infobyte Solutions, Pune (Aug 2023 – Present)
+- Built and maintained REST APIs in Python/Flask serving 10k daily active users.
+- Wrote SQL queries and managed PostgreSQL schema migrations.
+- No ML work in this role; all AI features are handled by a separate data science team.
+
+Intern — Infobyte Solutions, Pune (Feb 2023 – Jul 2023)
+- Assisted with API testing and bug fixes under senior developer supervision.
+
+PROJECTS
+SpamClassifier (github.com/rahulv/spam-classifier)
+- Trained a Naive Bayes and Logistic Regression classifier on the UCI SMS Spam dataset
+  using scikit-learn; 97% accuracy on the test set.
+- Jupyter Notebook only; not deployed.
+
+HousePricePrediction (personal project, 2023)
+- Linear regression on the Kaggle House Prices dataset; standard course exercise.
+
+EDUCATION
+B.E. Information Technology — Pune University, 2023 (CGPA 7.1 / 10)
+
+COURSES
+- Coursera: Machine Learning Specialisation (Andrew Ng) — completed 2023
+- Udemy: Python for Data Science Bootcamp — completed 2022
+
+COMMUNICATION
+- Wrote internal documentation for three API modules; received positive feedback from
+  the team lead.

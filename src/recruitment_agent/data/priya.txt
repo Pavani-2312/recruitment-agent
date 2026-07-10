@@ -1,0 +1,42 @@
+PRIYA SHARMA
+priya.sharma@email.com | github.com/priyasharma | Bangalore, India
+
+SUMMARY
+ML engineer with 2 years of experience building and deploying classification and NLP
+models. Comfortable across the full ML lifecycle — data prep, training, evaluation,
+and cloud deployment. Recent focus on LLM integrations.
+
+SKILLS
+Python, NumPy, Pandas, scikit-learn, PyTorch, HuggingFace Transformers, LangChain,
+FastAPI, Docker, AWS (SageMaker, Lambda, S3), Git, MLflow, SQL
+
+EXPERIENCE
+Junior ML Engineer — DataSprout Analytics, Bangalore (Jan 2024 – Present)
+- Fine-tuned a BERT-based text classifier on 50k support tickets; achieved 91% accuracy
+  (up from 74% with the previous rule-based system); model is live in production on AWS Lambda.
+- Built an end-to-end NLP pipeline (data ingestion → preprocessing → training → evaluation)
+  using scikit-learn and HuggingFace; reduced labelling time by 35% via active learning loop.
+- Integrated GPT-4o via OpenAI API into a customer-facing summarisation feature;
+  wrote prompt templates and added output validation layer.
+- Tracked all experiments with MLflow; wrote model cards for two production models.
+
+ML Intern — Quantify.ai, Remote (Jun 2023 – Dec 2023)
+- Trained a time-series regression model (XGBoost) on financial data to predict churn risk;
+  RMSE improved 18% over the baseline linear model.
+- Collaborated with a 4-person team; presented weekly results to the product manager.
+
+PROJECTS
+LoanDefaultPredictor (github.com/priyasharma/loan-default)
+- End-to-end binary classifier (LightGBM) on 200k rows; deployed to AWS Lambda with
+  a FastAPI wrapper; integrated SHAP for explainability dashboard.
+- Production load: ~2,000 inference requests/day; p99 latency 120ms.
+
+OpenSourceContrib — scikit-learn (2023)
+- Merged a documentation fix and a minor bug fix in the preprocessing module.
+
+EDUCATION
+B.Tech Computer Science — RVCE Bangalore, 2023 (CGPA 8.4 / 10)
+
+COMMUNICATION
+- Delivered a 20-minute internal talk on prompt engineering best practices to a 15-person
+  non-technical stakeholder group; slides available on request.
